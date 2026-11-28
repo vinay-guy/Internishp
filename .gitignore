@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Production Build
+dist/
+
+# Binaries & Temporary Tunnel Artifacts
+cloudflared.exe
+*.log
+
+# Environment variables & local secrets
+.env
+.env.local
+.env.*.local
+
+# Editor & OS temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

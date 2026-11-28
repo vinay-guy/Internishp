@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ============================================================ */
+    /* 1. SAHARA DESIGN SYSTEM PALETTE (Warm Minimalism from Stitch) */
+    /* ============================================================ */
+    --color-bg-app: #FAF5EE;
+    --color-surface: #FFFFFF;
+    --color-surface-hover: #F2ECE4;
+    --color-sidebar: #2A2420;
+    --color-brand-primary: #C2652A;
+    --color-brand-hover: #A34F19;
+    --color-brand-light: #FBE8D8;
+    --color-brand-border: #F0A878;
+    --color-accent-teal: #C2652A;
+    --color-border: #D8D0C8;
+    --color-border-subtle: #F2ECE4;
+    --color-text-primary: #3A302A;
+    --color-text-secondary: #605850;
+    --color-text-muted: #9A9088;
+
+    /* Semantic Status Tokens (Sahara Warm-Shifted) */
+    --color-status-success: #2E7D32;
+    --color-status-success-bg: #EDF7ED;
+    --color-status-success-border: #C8E6C9;
+    --color-status-warning: #C2652A;
+    --color-status-warning-bg: #FAF5EE;
+    --color-status-warning-border: #F0A878;
+    --color-status-danger: #C0392B;
+    --color-status-danger-bg: #FCE4E0;
+    --color-status-danger-border: #F5C6CB;
+
+    /* Metrics & Geometry */
+    --radius-card: 1rem;
+    --radius-button: 0.75rem;
+    --shadow-card: 0 2px 16px rgba(58, 48, 42, 0.04);
+  }
+
+  [data-theme="nursery"] {
+    /* ============================================================ */
+    /* 2. NURSERY SAHARA PALETTE (Warm Sand with Sienna & Terracotta) */
+    /* ============================================================ */
+    --color-bg-app: #FAF5EE;
+    --color-surface: #FFFFFF;
+    --color-surface-hover: #F2ECE4;
+    --color-sidebar: #FFFFFF;
+    --color-brand-primary: #C2652A;
+    --color-brand-hover: #A34F19;
+    --color-brand-light: #FBE8D8;
+    --color-brand-border: #F0A878;
+    --color-accent-teal: #2E7D32;
+    --color-border: #D8D0C8;
+    --color-border-subtle: #F2ECE4;
+    --color-text-primary: #3A302A;
+    --color-text-secondary: #605850;
+    --color-text-muted: #9A9088;
+
+    /* Bright Nursery Accent Tokens (Sahara Infused) */
+    --nursery-yellow: #E6A23C;
+    --nursery-sky: #C2652A;
+    --nursery-pink: #D47070;
+    --nursery-mint: #2E7D32;
+    --nursery-purple: #8C3C3C;
+    --nursery-orange: #C2652A;
+    --nursery-text: #3A302A;
+
+    /* Metrics & Geometry */
+    --radius-card: 1.5rem;
+    --radius-button: 1rem;
+    --shadow-card: 0 4px 14px -2px rgba(194, 101, 42, 0.12), 0 2px 6px -1px rgba(140, 60, 60, 0.08);
+  }
+
+  body {
+    @apply antialiased font-sans;
+    background-color: var(--color-bg-app);
+    color: var(--color-text-primary);
+  }
+}
+
+/* ============================================================ */
+/* SEAMLESS SVG DOODLE ART WATERMARK PATTERN                   */
+/* ============================================================ */
+.nursery-doodle-bg {
+  background-color: #FFFDF4;
+  background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round' opacity='0.16'%3E%3C!-- Smiling Sun --%3E%3Ccircle cx='24' cy='24' r='8' stroke='%23FFC700' stroke-width='1.5'/%3E%3Cpath d='M24 10v3M24 35v3M10 24h3M35 24h3M14 14l2 2M32 32l2 2M14 34l2-2M32 16l2-2' stroke='%23FFC700' stroke-width='1.2'/%3E%3C!-- Playful Star --%3E%3Cpolygon points='85,75 88,83 96,84 90,90 92,98 85,94 78,98 80,90 74,84 82,83' stroke='%238338EC' stroke-width='1.3'/%3E%3C!-- Fluffy Cloud --%3E%3Cpath d='M75 32c-3 0-5-2-5-4 0-4 4-7 8-6 1-3 5-5 8-4 2-1 5 0 6 2 3 0 5 2 5 5 0 3-2 5-5 5H75z' stroke='%2300BBF9' stroke-width='1.3'/%3E%3C!-- Balloon with string --%3E%3Ccircle cx='28' cy='90' r='7' stroke='%23FF4D6D' stroke-width='1.4'/%3E%3Cpath d='M28 97v4c0 2 2 4 2 6' stroke='%23FF4D6D' stroke-width='1.2'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 140px 140px;
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f2ece4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8d0c8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9a9088;
+}
+
+@keyframes pulse-subtle {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Playful Pop-In / Tactile Hover */
+.pop-card {
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+}
+
+.pop-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Print Styles for Mock Receipts & Report Cards */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .printable-area,
+  .printable-area * {
+    visibility: visible;
+  }
+
+  .printable-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 20px;
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
